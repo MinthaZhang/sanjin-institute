@@ -181,6 +181,16 @@ table { border-collapse: collapse; width: 100%; }
   color: #fff;
   transform: translateY(-1px);
 }
+.btn--gold {
+  background: var(--gold-2);
+  border-color: var(--gold-2);
+  color: var(--navy-deep);
+}
+.btn--gold:hover {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--navy);
+}
 .btn--ghost {
   background: transparent;
   border-color: rgba(255, 254, 250, .5);
