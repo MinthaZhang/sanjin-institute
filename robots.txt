@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minthazhang.github.io/sanjin-institute/sitemap.xml

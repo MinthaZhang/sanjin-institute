@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="泡面行为观察主视觉：一只线描面碗与数据坐标">
+  <defs>
+    <linearGradient id="bg01" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2138"/>
+      <stop offset=".55" stop-color="#103653"/>
+      <stop offset="1" stop-color="#0a1c31"/>
+    </linearGradient>
+    <radialGradient id="glow01" cx=".72" cy=".48" r=".5">
+      <stop offset="0" stop-color="#d9b87c" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#d9b87c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid01" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#e9dfc9" stroke-width=".6" opacity=".09"/>
+    </pattern>
+    <pattern id="dots01" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#e9dfc9" opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg01)"/>
+  <rect width="1200" height="760" fill="url(#grid01)"/>
+  <rect x="720" y="0" width="480" height="760" fill="url(#glow01)"/>
+  <g opacity=".45" fill="none" stroke="#d9b87c" stroke-width=".8">
+    <circle cx="880" cy="390" r="286"/>
+    <circle cx="880" cy="390" r="236"/>
+    <circle cx="880" cy="390" r="186" stroke-dasharray="2 8"/>
+  </g>
+  <g opacity=".2" stroke="#e9dfc9" stroke-width=".7">
+    <path d="M120 620H1080M120 655H1080M120 690H1080"/>
+    <path d="M180 600v110M260 600v110M340 600v110M420 600v110M500 600v110M580 600v110M660 600v110M740 600v110M820 600v110M900 600v110M980 600v110"/>
+  </g>
+  <g opacity=".7">
+    <path d="M680 300c30-42 74-46 104-12" fill="none" stroke="#d9b87c" stroke-width="1.2" stroke-dasharray="3 5"/>
+    <circle cx="680" cy="300" r="4" fill="#d9b87c"/>
+    <circle cx="784" cy="288" r="4" fill="#d9b87c"/>
+    <path d="M640 380c22-20 46-22 64-4" fill="none" stroke="#e9dfc9" stroke-width=".8" opacity=".6"/>
+    <circle cx="640" cy="380" r="3" fill="#e9dfc9" opacity=".7"/>
+  </g>
+  <g fill="none" stroke="#f6f4ee" stroke-linecap="round">
+    <path d="M806 420c-8-13-2-19 0-29 8-35-4-52 2-77 5-21 19-27 22-45" stroke-width="2.4" opacity=".78"/>
+    <path d="M880 416c-9-16-3-23 0-35 9-38-5-55 1-82 5-22 21-29 24-49" stroke-width="2.4" opacity=".9"/>
+    <path d="M954 421c-8-12-2-19 0-29 7-32-4-48 2-71 4-19 17-25 20-41" stroke-width="2.4" opacity=".7"/>
+  </g>
+  <g>
+    <ellipse cx="884" cy="452" rx="196" ry="38" fill="#081726" opacity=".55"/>
+    <ellipse cx="884" cy="447" rx="196" ry="38" fill="none" stroke="#f6f4ee" stroke-width="2.2"/>
+    <ellipse cx="884" cy="447" rx="178" ry="30" fill="none" stroke="#d9b87c" stroke-width=".9" opacity=".55"/>
+    <path d="M688 447c0 88 58 158 196 158s196-70 196-158" fill="none" stroke="#f6f4ee" stroke-width="2.4"/>
+    <path d="M708 469c14 62 68 112 176 112s162-50 176-112" fill="none" stroke="#f6f4ee" stroke-width=".9" opacity=".35"/>
+    <path d="M780 514c30 28 64 41 104 41s74-13 104-41" fill="none" stroke="#d9b87c" stroke-width="1.1" opacity=".8"/>
+    <path d="M828 584h112l12 22H816z" fill="none" stroke="#f6f4ee" stroke-width="2"/>
+    <path d="M786 606h196" stroke="#f6f4ee" stroke-width="2" stroke-linecap="round"/>
+    <g fill="none" stroke="#d9b87c" stroke-width="2.1" opacity=".9">
+      <path d="M760 492c18-22 36 18 56-4s38 18 58-4 38 18 58-4 34 16 52-2"/>
+      <path d="M752 518c20-20 38 16 58-6s40 18 60-4 40 18 60-6 36 16 54-2"/>
+    </g>
+  </g>
+  <g stroke="#d9b87c" stroke-width="2.6" stroke-linecap="round">
+    <path d="M1004 254l58 146"/>
+    <path d="M1030 246l58 146"/>
+  </g>
+  <g transform="translate(1024 594) rotate(-7)">
+    <rect width="66" height="66" fill="none" stroke="#b4543f" stroke-width="2.4"/>
+    <rect x="5" y="5" width="56" height="56" fill="none" stroke="#b4543f" stroke-width=".8" opacity=".7"/>
+    <text x="33" y="30" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="17" fill="#d06a52">观</text>
+    <text x="33" y="51" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="17" fill="#d06a52">察</text>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#e9dfc9">
+    <text x="78" y="690" font-size="11" letter-spacing="4" opacity=".55">OBSERVATION NO. 001</text>
+    <text x="1012" y="700" font-size="11" letter-spacing="3" opacity=".55" text-anchor="end">T+03:00</text>
+  </g>
+</svg>

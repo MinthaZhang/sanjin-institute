@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" role="img" aria-label="动态漫分镜：宿舍床铺与脚印">
+  <defs>
+    <pattern id="cpDots3" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#1d2f43" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="420" height="560" fill="#f3eee2"/>
+  <rect x="18" y="18" width="384" height="524" fill="none" stroke="#1d2f43" stroke-width="2.4"/>
+  <rect x="30" y="30" width="360" height="500" fill="#f8f4e9"/>
+  <rect x="30" y="30" width="360" height="500" fill="url(#cpDots3)" opacity=".5"/>
+  <g stroke="#1d2f43" fill="none" stroke-width="2.2">
+    <path d="M62 288h200v150H62z"/>
+    <path d="M62 288c0-22 18-40 40-40h120c22 0 40 18 40 40"/>
+    <path d="M84 310h156v86H84z" fill="#e8ddc2" opacity=".6"/>
+    <path d="M62 438v34M262 438v34"/>
+    <path d="M286 268h54v170h-54"/>
+    <path d="M310 268v-38h18v38"/>
+  </g>
+  <g fill="none" stroke="#1d2f43" stroke-width="2">
+    <ellipse cx="126" cy="340" rx="13" ry="24" transform="rotate(-12 126 340)"/>
+    <ellipse cx="168" cy="358" rx="13" ry="24" transform="rotate(8 168 358)"/>
+    <ellipse cx="206" cy="336" rx="13" ry="24" transform="rotate(-6 206 336)"/>
+    <path d="M112 322c6-4 14-4 20 0M154 340c6-4 14-4 20 0M192 318c6-4 14-4 20 0"/>
+  </g>
+  <path d="M232 390c-4-8 4-10 2-18 6 4 10 0 12 8 2-6 10-6 10 2 0 8-10 12-24 8z" fill="none" stroke="#1d2f43" stroke-width="1.6"/>
+  <g stroke="#1d2f43" stroke-width="1.6" opacity=".55">
+    <path d="M80 470h180M80 482h140"/>
+  </g>
+  <g>
+    <path d="M126 88h128l-14 36H126z" fill="#f8f4e9" stroke="#1d2f43" stroke-width="2.2"/>
+    <text x="148" y="113" font-family="Songti SC, SimSun, serif" font-size="20" fill="#1d2f43">……</text>
+  </g>
+  <g stroke="#1d2f43" stroke-width="1.2" opacity=".4">
+    <path d="M286 450l24 24M310 450l-24 24"/>
+  </g>
+  <text x="36" y="512" font-family="Helvetica Neue, Arial, sans-serif" font-size="9" letter-spacing="3" fill="#1d2f43" opacity=".55">PANEL 03 / 宿舍边界</text>
+  <text x="384" y="512" text-anchor="end" font-family="Songti SC, SimSun, serif" font-size="10" fill="#9e3b2f" opacity=".8">分镜示意</text>
+</svg>

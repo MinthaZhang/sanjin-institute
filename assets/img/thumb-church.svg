@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="候面教典籍插图">
+  <defs>
+    <linearGradient id="tcbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2338"/><stop offset="1" stop-color="#183d54"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#tcbg)"/>
+  <g opacity=".14" stroke="#e9dfc9" stroke-width=".8">
+    <path d="M0 80h800M0 160h800M0 240h800M0 320h800M0 400h800M0 480h800"/>
+    <path d="M80 0v520M160 0v520M240 0v520M320 0v520M400 0v520M480 0v520M560 0v520M640 0v520M720 0v520"/>
+  </g>
+  <g transform="translate(400 260)">
+    <circle r="196" fill="none" stroke="#c9a86a" stroke-width="1.2" opacity=".8"/>
+    <circle r="176" fill="none" stroke="#e9dfc9" stroke-width=".6" opacity=".35" stroke-dasharray="2 6"/>
+    <circle r="120" fill="none" stroke="#c9a86a" stroke-width=".8" opacity=".45"/>
+    <path d="M-74 -6h148c0 49-31 80-74 80S-74 43-74 -6z" fill="none" stroke="#f6f4ee" stroke-width="2.4"/>
+    <path d="M-92 -6h184" stroke="#f6f4ee" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-54 48c14 14 33 21 54 21s40-7 54-21" fill="none" stroke="#c9a86a" stroke-width="1.6"/>
+    <g fill="none" stroke="#c9a86a" stroke-width="2.2" stroke-linecap="round">
+      <path d="M-36 -18c-8-14 8-21 0-35M0 -18c-8-14 8-21 0-35M36 -18c-8-14 8-21 0-35"/>
+    </g>
+    <text x="0" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f6f4ee" opacity=".9">3′</text>
+  </g>
+  <g font-family="Songti SC, SimSun, serif" fill="#e9dfc9" opacity=".85">
+    <text x="60" y="88" font-size="12" letter-spacing="6">太初有碗</text>
+    <text x="60" y="116" font-size="12" letter-spacing="6" opacity=".55">万物都在等那三分钟</text>
+    <text x="740" y="452" text-anchor="end" font-size="12" letter-spacing="4">候面教典籍 · 初版</text>
+  </g>
+  <text x="60" y="466" font-family="Helvetica Neue, Arial, sans-serif" font-size="10" letter-spacing="3" fill="#e9dfc9" opacity=".45">THE CHURCH OF THE THREE MINUTES</text>
+  <g transform="translate(666 66) rotate(-7)" opacity=".9">
+    <rect width="66" height="66" fill="none" stroke="#b4543f" stroke-width="2.2"/>
+    <text x="33" y="29" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="16" fill="#d06a52">教典</text>
+    <text x="33" y="50" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="16" fill="#d06a52">藏</text>
+  </g>
+</svg>

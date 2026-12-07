@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="档案归档插图">
+  <rect width="800" height="520" fill="#ece7da"/>
+  <g opacity=".22" stroke="#c9bfa9" stroke-width="1">
+    <path d="M0 60h800M0 130h800M0 200h800M0 270h800M0 340h800M0 410h800M0 480h800"/>
+    <path d="M80 0v520M160 0v520M240 0v520M320 0v520M400 0v520M480 0v520M560 0v520M640 0v520M720 0v520"/>
+  </g>
+  <g transform="translate(160 86)">
+    <path d="M0 42h184l24 28h266v292H0z" fill="#f8f5ec" stroke="#1d2f43" stroke-width="3"/>
+    <path d="M0 70h474v292H0z" fill="#f8f5ec" stroke="#1d2f43" stroke-width="3"/>
+    <rect x="36" y="104" width="168" height="220" fill="none" stroke="#1d2f43" stroke-width="1.4"/>
+    <g stroke="#1d2f43" stroke-width="4">
+      <path d="M56 138h126M56 160h126M56 182h92M56 204h126M56 226h108M56 248h126M56 270h74M56 292h112"/>
+    </g>
+    <g stroke="#9e3b2f" stroke-width="2" fill="none">
+      <rect x="270" y="118" width="150" height="78" transform="rotate(-4 270 118)"/>
+      <text x="345" y="152" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#9e3b2f" transform="rotate(-4 270 118)">ARCHIVE</text>
+      <text x="345" y="180" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#9e3b2f" transform="rotate(-4 270 118)">V1.0</text>
+    </g>
+    <g stroke="#1d2f43" stroke-width="1.2" opacity=".55">
+      <path d="M270 244h160M270 264h136M270 284h160M270 304h92"/>
+    </g>
+    <g transform="translate(374 330)">
+      <path d="M0 12h44c0 14-9 23-22 23S0 26 0 12z" fill="none" stroke="#9e3b2f" stroke-width="2"/>
+      <path d="M-5 12h54" stroke="#9e3b2f" stroke-width="2"/>
+      <path d="M8 8c-2-4 2-6 0-10M20 8c-2-4 2-6 0-10M32 8c-2-4 2-6 0-10" fill="none" stroke="#9e3b2f" stroke-width="1.4"/>
+    </g>
+  </g>
+  <text x="48" y="476" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" letter-spacing="4" fill="#1d2f43" opacity=".55">HB-OS-2026-001 / FILE COPY</text>
+</svg>

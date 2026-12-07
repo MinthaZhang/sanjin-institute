@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="数据发布主视觉：泡面价格指数曲线">
+  <defs>
+    <linearGradient id="bg03" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2036"/>
+      <stop offset=".55" stop-color="#102f49"/>
+      <stop offset="1" stop-color="#081a2c"/>
+    </linearGradient>
+    <radialGradient id="glow03" cx=".74" cy=".46" r=".5">
+      <stop offset="0" stop-color="#c9a86a" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#c9a86a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="area03" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9b87c" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#d9b87c" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid03" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#e9dfc9" stroke-width=".6" opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg03)"/>
+  <rect width="1200" height="760" fill="url(#grid03)"/>
+  <rect x="660" y="0" width="540" height="760" fill="url(#glow03)"/>
+  <g opacity=".28" fill="none" stroke="#e9dfc9" stroke-width=".8">
+    <path d="M636 596h488M636 520h488M636 444h488M636 368h488M636 292h488M636 216h488"/>
+    <path d="M636 596V186M758 596V186M880 596V186M1002 596V186M1124 596V186"/>
+  </g>
+  <g opacity=".55">
+    <path d="M636 596h488" stroke="#e9dfc9" stroke-width="1.2"/>
+    <path d="M636 596V186" stroke="#e9dfc9" stroke-width="1.2"/>
+  </g>
+  <path d="M636 512L704 500L772 476L840 486L908 438L976 414L1044 426L1112 388L1112 596L636 596Z" fill="url(#area03)"/>
+  <path d="M636 512L704 500L772 476L840 486L908 438L976 414L1044 426L1112 388" fill="none" stroke="#d9b87c" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#0b2036" stroke="#d9b87c" stroke-width="2.4">
+    <circle cx="636" cy="512" r="5"/><circle cx="704" cy="500" r="5"/><circle cx="772" cy="476" r="5"/><circle cx="840" cy="486" r="5"/><circle cx="908" cy="438" r="5"/><circle cx="976" cy="414" r="5"/><circle cx="1044" cy="426" r="5"/><circle cx="1112" cy="388" r="5"/>
+  </g>
+  <g fill="#d9b87c" opacity=".9">
+    <rect x="686" y="544" width="26" height="52"/>
+    <rect x="748" y="530" width="26" height="66"/>
+    <rect x="810" y="554" width="26" height="42"/>
+    <rect x="872" y="512" width="26" height="84"/>
+    <rect x="934" y="536" width="26" height="60"/>
+    <rect x="996" y="506" width="26" height="90"/>
+    <rect x="1058" y="548" width="26" height="48"/>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#e9dfc9" opacity=".65">
+    <text x="636" y="626" font-size="10" letter-spacing="2">DEC</text>
+    <text x="748" y="626" font-size="10" letter-spacing="2">FEB</text>
+    <text x="860" y="626" font-size="10" letter-spacing="2">APR</text>
+    <text x="972" y="626" font-size="10" letter-spacing="2">JUN</text>
+    <text x="1084" y="626" font-size="10" letter-spacing="2">AUG</text>
+    <text x="636" y="176" font-size="10" letter-spacing="2">INDEX</text>
+  </g>
+  <g>
+    <rect x="948" y="232" width="196" height="98" fill="#081a2c" opacity=".55" stroke="#d9b87c" stroke-width=".7"/>
+    <text x="968" y="266" font-family="Songti SC, SimSun, serif" font-size="15" fill="#e9dfc9" opacity=".75">泡面价格指数</text>
+    <text x="968" y="310" font-family="Georgia, Songti SC, serif" font-size="42" fill="#f6f4ee">100.0</text>
+    <text x="1094" y="310" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" fill="#d9b87c" letter-spacing="1">PMI</text>
+  </g>
+  <g transform="translate(1080 642) rotate(-7)" opacity=".9">
+    <rect width="64" height="64" fill="none" stroke="#b4543f" stroke-width="2.4"/>
+    <text x="32" y="30" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="16" fill="#d06a52">数据</text>
+    <text x="32" y="51" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="16" fill="#d06a52">发布</text>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#e9dfc9">
+    <text x="78" y="690" font-size="11" letter-spacing="4" opacity=".55">PMI / 2026.11</text>
+    <text x="1012" y="712" font-size="11" letter-spacing="3" opacity=".55" text-anchor="end">N = 1 CAMPUS</text>
+  </g>
+</svg>

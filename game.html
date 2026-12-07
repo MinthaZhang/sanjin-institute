@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>衍生游戏项目组 | 天津外星语大学三金研究院</title>
+<meta name="description" content="三金研究院衍生游戏项目组：《泡面英雄》浏览器试玩版、设计原则、开发日志与技术架构。">
+<meta name="keywords" content="三金研究院,泡面,行为观察,泡面经济学,候面教,天津外星语大学,专项研究,档案库">
+<meta name="author" content="天津外星语大学王三金行为与泡面现象综合研究院">
+<meta name="theme-color" content="#0e2c49">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://minthazhang.github.io/sanjin-institute/culture.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="天津外星语大学三金研究院">
+<meta property="og:title" content="衍生游戏项目组 | 天津外星语大学三金研究院">
+<meta property="og:description" content="三金研究院衍生游戏项目组：《泡面英雄》浏览器试玩版、设计原则、开发日志与技术架构。">
+<meta property="og:url" content="https://minthazhang.github.io/sanjin-institute/culture.html">
+<meta property="og:image" content="https://minthazhang.github.io/sanjin-institute/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+
+
+</head>
+<body class="page-culture">
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap topbar__inner">
+    <div class="topbar__left">
+      <a href="about.html#affiliation" class="topbar__org">天津外星语大学</a>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <span>三金研究院</span>
+    </div>
+    <div class="topbar__right">
+      <a href="en.html" lang="en">EN</a>
+      <span aria-hidden="true">|</span>
+      <a href="about.html#charter">信息公开</a>
+      <span aria-hidden="true">|</span>
+      <a href="contact.html#visit">访问预约</a>
+      <span aria-hidden="true">|</span>
+      <button class="linklike" type="button" data-search-open>站内检索</button>
+    </div>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="brand" href="index.html" aria-label="天津外星语大学三金研究院 首页">
+      <img class="brand__logo" src="assets/img/logo.svg" alt="" width="58" height="58">
+      <span class="brand__text">
+        <span class="brand__cn">天津外星语大学王三金行为与泡面现象综合研究院</span>
+        <span class="brand__en">Research Institute for Wang Sanjin&#x27;s Behavior and Instant Noodle Phenomena</span>
+      </span>
+      <span class="brand__short">三金研究院</span>
+    </a>
+    <div class="masthead__aside">
+      <button class="search-btn" type="button" data-search-open aria-label="打开站内检索">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <span>站内检索</span>
+      </button>
+      <a class="btn btn--outline btn--small" href="contact.html#visit">来访预约</a>
+      <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="drawer" aria-label="打开导航菜单">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mainnav" id="mainnav" aria-label="主导航">
+  <div class="wrap mainnav__inner">
+    <ul class="nav"><li class="nav__item"><a href="index.html">首页</a></li><li class="nav__item has-sub"><a href="about.html">研究院概况</a><div class="subnav"><a href="about.html#intro">研究院简介</a><a href="about.html#org">组织架构</a><a href="about.html#committee">学术委员会</a><a href="about.html#leadership">现任领导</a><a href="about.html#charter">章程与制度</a><a href="contact.html">联系我们</a></div></li><li class="nav__item has-sub"><a href="about.html#org">机构设置</a><div class="subnav subnav--wide"><div class="subnav__grid"><p class="subnav__label">研究单元 / Research Units</p><a href="archive.html">泡面典型事例档案库<span class="muted" style="float:right;font-family:var(--en);font-size:9px;letter-spacing:.1em">01</span></a><a href="lab.html">泡面经济学实验室<span class="muted" style="float:right;font-family:var(--en);font-size:9px;letter-spacing:.1em">02</span></a><a href="comic.html">同人动态漫创作研究室<span class="muted" style="float:right;font-family:var(--en);font-size:9px;letter-spacing:.1em">03</span></a><a href="game.html">衍生游戏项目组<span class="muted" style="float:right;font-family:var(--en);font-size:9px;letter-spacing:.1em">04</span></a><a href="reports.html">专项研究报告归档库<span class="muted" style="float:right;font-family:var(--en);font-size:9px;letter-spacing:.1em">05</span></a><a href="church.html">候面教宗教事务部<span class="muted" style="float:right;font-family:var(--en);font-size:9px;letter-spacing:.1em">06</span></a><p class="subnav__label">交叉平台 / Platforms</p><a href="research.html#platforms">科研平台与观察室</a><a href="resources.html">开放数据与资料下载</a></div></div></li><li class="nav__item has-sub"><a href="research.html">科学研究</a><div class="subnav"><a href="research.html#directions">研究方向</a><a href="research.html#methods">研究方法</a><a href="research.html#platforms">科研平台</a><a href="research.html#publications">学术成果</a><a href="research.html#ethics">学术伦理</a><a href="research.html#grants">开放课题</a></div></li><li class="nav__item has-sub"><a href="resources.html">档案与报告</a><div class="subnav"><a href="archive.html">泡面典型事例档案库</a><a href="reports.html">专项研究报告归档库</a><a href="lab.html#data">数据发布</a><a href="resources.html">资料下载</a><a href="resources.html#citation">引用规范</a></div></li><li class="nav__item has-sub"><a href="news.html">新闻资讯</a><div class="subnav"><a href="news.html">新闻动态</a><a href="news.html#notices">通知公告</a><a href="news.html#events">学术活动</a><a href="news.html#media">媒体关注</a></div></li><li class="nav__item active has-sub"><a href="comic.html" aria-current="page">文化传播</a><div class="subnav"><a href="comic.html">同人动态漫创作研究室</a><a href="game.html">衍生游戏项目组</a><a href="church.html">候面教宗教事务部</a><a href="lab.html">泡面经济学实验室</a></div></li><li class="nav__item"><a href="contact.html">联系我们</a></li></ul>
+    <div class="nav__meta"><span class="dot" aria-hidden="true"></span><span>INSTITUTE OF BEHAVIOR &amp; NOODLE PHENOMENA</span></div>
+  </div>
+</nav>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="站点导航">
+    <div class="drawer__head">
+      <strong>三金研究院</strong>
+      <button class="drawer__close" type="button" data-menu-close aria-label="关闭导航">×</button>
+    </div>
+    <div class="drawer__group"><a href="index.html">首页</a></div><div class="drawer__group"><button type="button" data-drawer-sub aria-expanded="false">研究院概况</button><div class="drawer__sub"><a href="about.html#intro">研究院简介</a><a href="about.html#org">组织架构</a><a href="about.html#committee">学术委员会</a><a href="about.html#leadership">现任领导</a><a href="about.html#charter">章程与制度</a><a href="contact.html">联系我们</a><a href="about.html">栏目首页</a></div></div><div class="drawer__group"><button type="button" data-drawer-sub aria-expanded="false">机构设置</button><div class="drawer__sub"><a href="archive.html">泡面典型事例档案库</a><a href="lab.html">泡面经济学实验室</a><a href="comic.html">同人动态漫创作研究室</a><a href="game.html">衍生游戏项目组</a><a href="reports.html">专项研究报告归档库</a><a href="church.html">候面教宗教事务部</a><a href="research.html#platforms">科研平台与观察室</a><a href="resources.html">资料下载</a><a href="about.html#org">栏目首页</a></div></div><div class="drawer__group"><button type="button" data-drawer-sub aria-expanded="false">科学研究</button><div class="drawer__sub"><a href="research.html#directions">研究方向</a><a href="research.html#methods">研究方法</a><a href="research.html#platforms">科研平台</a><a href="research.html#publications">学术成果</a><a href="research.html#ethics">学术伦理</a><a href="research.html#grants">开放课题</a><a href="research.html">栏目首页</a></div></div><div class="drawer__group"><button type="button" data-drawer-sub aria-expanded="false">档案与报告</button><div class="drawer__sub"><a href="archive.html">泡面典型事例档案库</a><a href="reports.html">专项研究报告归档库</a><a href="lab.html#data">数据发布</a><a href="resources.html">资料下载</a><a href="resources.html#citation">引用规范</a><a href="resources.html">栏目首页</a></div></div><div class="drawer__group"><button type="button" data-drawer-sub aria-expanded="false">新闻资讯</button><div class="drawer__sub"><a href="news.html">新闻动态</a><a href="news.html#notices">通知公告</a><a href="news.html#events">学术活动</a><a href="news.html#media">媒体关注</a><a href="news.html">栏目首页</a></div></div><div class="drawer__group"><button type="button" data-drawer-sub aria-expanded="false">文化传播</button><div class="drawer__sub"><a href="comic.html">同人动态漫创作研究室</a><a href="game.html">衍生游戏项目组</a><a href="church.html">候面教宗教事务部</a><a href="lab.html">泡面经济学实验室</a><a href="comic.html">栏目首页</a></div></div><div class="drawer__group"><a href="contact.html">联系我们</a></div>
+    <div class="drawer__foot">
+      <span>天津市海河教育园区 外星语大学 明理楼 4 层</span>
+      <span>022-8888 0000</span>
+      <a href="contact.html">联系我们</a>
+    </div>
+  </div>
+</div>
+
+<div class="search-overlay" id="searchOverlay" aria-hidden="true">
+  <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+    <div class="search-panel__head">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <label for="siteSearch" class="sr-only" id="searchTitle">站内检索</label>
+      <input id="siteSearch" type="search" data-search-input placeholder="检索档案、报告、新闻或研究单元…" autocomplete="off">
+      <button class="search-close" type="button" data-search-close aria-label="关闭检索">×</button>
+    </div>
+    <div class="search-hint">
+      <span>试试：<b>EC-01</b> · <b>泡面指数</b> · <b>候面教</b> · <b>第六届研讨会</b></span>
+      <span><kbd>Ctrl</kbd> + <kbd>K</kbd> 打开 · <kbd>Esc</kbd> 关闭</span>
+    </div>
+    <div class="search-results" data-search-results></div>
+    <div class="search-foot">
+      <span data-search-count>推荐阅读</span>
+      <span>检索范围：全站公开内容</span>
+    </div>
+  </div>
+</div>
+<main id="main">
+
+<header class="page-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><a href="comic.html">文化传播</a><span aria-hidden="true">/</span><strong>衍生游戏项目组</strong></nav>
+    <p class="kicker">DERIVATIVE GAME PROJECT</p>
+    <h1>衍生游戏项目组</h1>
+    <p class="lead">把行为观察转译为可交互的机制。玩家不是在阅读一个结论，而是在操作中经历选择、代价与合理化。</p>
+    
+  </div>
+</header>
+
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="game-hero">
+      <img src="assets/img/game-key.svg" alt="《泡面英雄》游戏主视觉：像素面碗英雄与敌人" width="1200" height="760" loading="eager">
+      <div class="game-hero__overlay">
+        <div class="wrap game-hero__content">
+          <span class="game-badge">Demo Build 0.9.4 · Online</span>
+          <h1>泡面英雄</h1>
+          <p>一个连吃三个月泡面的穷大学生，被邪教当成天选之子，只好用前女友退回来的口红、食堂的油汤和九块九包邮的车钥匙，把整个邪教打成番茄酱。</p>
+          <div class="game-hero__actions">
+            <a class="btn btn--play" href="https://minthazhang.github.io/paomian-hero/" target="_blank" rel="noopener noreferrer">开始试玩 ↗</a>
+            <a class="btn btn--ghost" href="#devlog">查看开发日志</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="game-info">
+      <div><span>类型</span><strong>2D 横版跑轰 / 割草射击</strong></div>
+      <div><span>平台</span><strong>浏览器 · 键鼠 / 触屏</strong></div>
+      <div><span>技术</span><strong>TypeScript + Vite + Canvas 2D</strong></div>
+      <div><span>体量</span><strong>3 关 · 4 BOSS · 约 20 分钟</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap layout-2col">
+    <div>
+      <div class="prose">
+        <p>《泡面英雄》是研究院衍生游戏项目组的首个公开作品。项目组试图回答一个设计问题：如果不用文字解释，能不能让玩家在 20 分钟内“身体性地”理解消费决策中的矛盾？</p>
+        <p>游戏把档案材料转译为武器、装备与关卡机制：“十元爱心”将金额追讨变成吸附敌人的黑洞；“咬过的巧克力”将冲动满足变成范围减速；“泡面桶油汤”将隐蔽报复变成持续灼烧区域。每个机制都对应一个可讨论的行为片段，而不是一段说教。</p>
+        <p>作品采用低分辨率像素美术与程序化音效，零外部素材依赖，构建产物为纯静态文件。项目组同时公开开发日志、数值表与关卡结构说明，供教学与研究使用。</p>
+      </div>
+
+      
+<div class="section-head">
+  <div class="section-head__main">
+    <p class="kicker">DESIGN</p>
+    <h2>设计原则</h2>
+    <p>机制即解释：不告诉玩家结论，让玩家在操作中自己遇到问题。</p>
+  </div>
+  
+</div>
+
+      <div class="feature-grid">
+        <div class="feature-item"><h4>因果回旋镖</h4><p>主角过去占的每一次便宜、回避的每一次沟通，都会在游戏里变成武器、装备或 BOSS 回来找他。玩家捡到的不是道具，是材料。</p></div>
+        <div class="feature-item"><h4>穷人游击战</h4><p>没有正经武器，全靠山寨货、生活用品和一股“我亏了”的怨气。动作猥琐，后坐力夸张，大招像在心疼钱。</p></div>
+        <div class="feature-item"><h4>三关封顶</h4><p>宁可少一个系统，也不要半个成品。3 关、4 BOSS、20 分钟，熟练后 12–15 分钟，适合重复游玩。</p></div>
+        <div class="feature-item"><h4>可回滚</h4><p>每个里程碑打一个 tag，数据表与引擎分离。加一个新梗只需改一行 JSON、加一张 16px 图、写一句台词。</p></div>
+      </div>
+
+      
+<div class="section-head">
+  <div class="section-head__main">
+    <p class="kicker">SCREENSHOTS</p>
+    <h2>试玩截图</h2>
+    <p>画面来自 Build 0.9.4，实际体验以线上版本为准。</p>
+  </div>
+  
+</div>
+
+      <div class="shot-grid">
+        <figure><img src="assets/img/game-shot-1.svg" alt="游戏截图：食堂惊魂夜关卡" loading="lazy"><figcaption>STAGE 01 · 食堂惊魂夜 / 中 BOSS 战</figcaption></figure>
+        <figure><img src="assets/img/game-shot-2.svg" alt="游戏截图：小卖部补给界面" loading="lazy"><figcaption>SHOP · 小卖部 / 面包与套餐的性价比陷阱</figcaption></figure>
+      </div>
+
+      <div id="devlog" style="margin-top:34px">
+        
+<div class="section-head">
+  <div class="section-head__main">
+    <p class="kicker">DEVLOG</p>
+    <h2>开发日志</h2>
+    <p>从垂直切片到公开测试，共 5 个里程碑。</p>
+  </div>
+  
+</div>
+
+        <ul class="devlog"><li><time>2026-09-18</time><div><h4>Build 0.9.4 公开测试</h4><p>完成 3 个关卡、4 场 BOSS 战、20 余种词条；修复手机触屏摇杆漂移与暂停状态下的输入泄漏。</p></div></li><li><time>2026-08-30</time><div><h4>BOSS 三阶段重构</h4><p>将食堂惊魂夜的三个阶段改为可读的预兆动作，降低初见杀概率；增加受伤后的无敌帧提示。</p></div></li><li><time>2026-08-12</time><div><h4>美术与音效统一</h4><p>确定 12 色调色板与 480×270 像素画布；用 WebAudio 合成方波与噪声，取消外部音频素材。</p></div></li><li><time>2026-07-26</time><div><h4>垂直切片完成</h4><p>跑、跳、射三件套手感定稿；引入 F1 调参面板，支持实时调整重力、跳跃与射速。</p></div></li><li><time>2026-06-20</time><div><h4>项目启动</h4><p>确立“机制即解释”的设计原则，决定以档案事件作为武器、装备与 BOSS 的素材来源。</p></div></li></ul>
+      </div>
+
+      <div class="prose" style="margin-top:34px">
+        <h2>技术架构</h2>
+        <p>项目采用 TypeScript、Vite 与 Canvas 2D，内部像素画布 480×270，整数倍缩放，关闭图像平滑。逻辑与渲染分离；敌人、武器、道具、词条与对话均为 JSON 表，新增内容无需修改引擎。音频使用 WebAudio 程序化合成，存档写入 localStorage。</p>
+        <div class="table-wrap" style="margin:18px 0">
+          <table class="table">
+            <thead><tr><th>模块</th><th>方案</th><th>说明</th></tr></thead>
+            <tbody>
+              <tr><td>渲染</td><td>Canvas 2D</td><td>整数倍缩放，像素级精确</td></tr>
+              <tr><td>构建</td><td>Vite</td><td>纯静态产物，可离线打开</td></tr>
+              <tr><td>数据</td><td>JSON 表</td><td>敌人、武器、道具、词条、对话</td></tr>
+              <tr><td>音频</td><td>WebAudio</td><td>方波 / 噪声合成，零素材</td></tr>
+              <tr><td>存档</td><td>localStorage</td><td>最高分、解锁、设置</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>项目成员</h2>
+        <p>项目组由 4 名成员组成：策划与文本（陆开）、程序与关卡（周予）、像素美术（沈鹭）、音效与测试（何知微）。研究院提供档案调阅、伦理审查与测试场地支持。</p>
+        <div class="note"><strong>适龄提示：</strong>作品含卡通暴力、夸张血腥与校园梗，建议 16 岁以上玩家体验。作品为虚构叙事，人物与情节经过艺术加工，不构成对任何现实个人的事实陈述。</div>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <div class="side-card">
+        <div class="side-card__head">项目信息<span>PROJECT</span></div>
+        <div class="side-card__body">
+          <div class="side-facts">
+            <div><span>项目名称</span><span>泡面英雄 / PAOMIAN HERO</span></div>
+            <div><span>立项时间</span><span>2026 年 6 月</span></div>
+            <div><span>当前版本</span><span>Build 0.9.4</span></div>
+            <div><span>状态</span><span>公开测试</span></div>
+            <div><span>收费模式</span><span>免费 · 不联网 · 不上架</span></div>
+            <div><span>适龄</span><span>16+</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="side-card__head">试玩入口<span>PLAY</span></div>
+        <div class="side-card__body" style="text-align:center">
+          <img src="assets/img/qr-game.png" alt="《泡面英雄》试玩版二维码" width="150" height="150" style="margin:0 auto 10px" loading="lazy">
+          <p style="font-size:12px">手机扫码，建议横屏游玩</p>
+          <a class="btn btn--block btn--small" href="https://minthazhang.github.io/paomian-hero/" target="_blank" rel="noopener noreferrer">进入试玩 ↗</a>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="side-card__head">相关研究<span>REPORT</span></div>
+        <div class="side-card__body">
+          <ul class="side-list">
+            <li><a href="report-rp-08.html">RP-2026-008 严肃游戏作为行为科普载体</a></li>
+            <li><a href="report-rp-07.html">RP-2026-007 动态漫画中的青年叙事</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="side-card__head">反馈<span>FEEDBACK</span></div>
+        <div class="side-card__body">
+          <p>试玩版仍在迭代。欢迎通过邮件提交 bug、手感建议或关卡创意。</p>
+          <p><a href="mailto:game@tsj.tjfl.edu.cn">game@tsj.tjfl.edu.cn</a></p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap footer__main">
+    <div>
+      <div class="footer__brand">
+        <img src="assets/img/logo-white.svg" alt="" width="52" height="52">
+        <div>
+          <strong>天津外星语大学王三金行为与泡面现象综合研究院</strong>
+          <p>Research Institute for Wang Sanjin&#x27;s Behavior and Instant Noodle Phenomena<br>成立于 2026 年 3 月</p>
+        </div>
+      </div>
+      <div class="footer__qr">
+        <img src="assets/img/qr-game.png" alt="《泡面英雄》试玩版二维码" width="72" height="72" loading="lazy">
+        <p>扫码进入<br>《泡面英雄》试玩版</p>
+      </div>
+    </div>
+    <div>
+      <h3>快速链接<span>Quick Links</span></h3>
+      <ul><li><a href="about.html#intro">研究院简介</a></li><li><a href="about.html#org">组织架构</a></li><li><a href="news.html">新闻动态</a></li><li><a href="archive.html">档案库</a></li><li><a href="reports.html">报告库</a></li><li><a href="resources.html">资料下载</a></li></ul>
+    </div>
+    <div>
+      <h3>机构设置<span>Research Units</span></h3>
+      <ul><li><a href="archive.html">泡面典型事例档案库</a></li><li><a href="lab.html">泡面经济学实验室</a></li><li><a href="comic.html">同人动态漫创作研究室</a></li><li><a href="game.html">衍生游戏项目组</a></li><li><a href="reports.html">专项研究报告归档库</a></li><li><a href="church.html">候面教宗教事务部</a></li></ul>
+    </div>
+    <div>
+      <h3>联系我们<span>Contact</span></h3>
+      <div class="footer__contact">
+        <span>地址</span>天津市海河教育园区 外星语大学 明理楼 4 层
+        <span>邮编</span>300350
+        <span>电话</span>022-8888 0000
+        <span>邮箱</span><a href="mailto:office@tsj.tjfl.edu.cn">office@tsj.tjfl.edu.cn</a>
+        <span>办公时间</span>周一至周五 09:00–17:00
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© <span data-year>2026</span> 天津外星语大学王三金行为与泡面现象综合研究院</span>
+    <span>津ICP备2026000001号-1 · 津公网安备 12011602000001号</span>
+    <span>本站为虚构学术机构网站，所涉人物均为化名，内容仅用于研究与交流。</span>
+    <span><a href="sitemap.html">网站地图</a> · <a href="about.html#charter">信息公开</a> · <a href="research.html#ethics">学术伦理</a></span>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="返回顶部">↑</button><script src="assets/js/charts.js"></script><script src="assets/js/site-data.js"></script><script src="assets/js/main.js"></script></body></html>

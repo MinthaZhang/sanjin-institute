@@ -1,0 +1,16 @@
+{
+  "name": "天津外星语大学王三金行为与泡面现象综合研究院",
+  "short_name": "三金研究院",
+  "description": "天津外星语大学三金研究院官方网站（虚构学术机构）",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f6f3ea",
+  "theme_color": "#0e2c49",
+  "icons": [
+    {
+      "src": "assets/img/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="泡面英雄像素游戏插图">
+  <defs>
+    <linearGradient id="tgbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#090d18"/><stop offset=".65" stop-color="#17122a"/><stop offset="1" stop-color="#241026"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#tgbg)"/>
+  <g fill="#f6f4ee" opacity=".7">
+    <rect x="90" y="52" width="3" height="3"/><rect x="170" y="90" width="2" height="2"/><rect x="260" y="48" width="2" height="2"/><rect x="352" y="78" width="3" height="3"/><rect x="470" y="42" width="2" height="2"/><rect x="590" y="86" width="3" height="3"/><rect x="700" y="56" width="2" height="2"/><rect x="742" y="120" width="2" height="2"/>
+  </g>
+  <g fill="#d9b87c" opacity=".85">
+    <path d="M640 92h116v116H640z" opacity=".12"/>
+    <circle cx="698" cy="150" r="38" fill="none" stroke="#d9b87c" stroke-width="2" opacity=".6"/>
+  </g>
+  <g fill="#1a2138">
+    <rect x="0" y="300" width="70" height="180"/><rect x="82" y="250" width="54" height="230"/><rect x="148" y="320" width="82" height="160"/><rect x="248" y="280" width="48" height="200"/><rect x="310" y="340" width="90" height="140"/><rect x="612" y="310" width="62" height="170"/><rect x="686" y="264" width="52" height="216"/><rect x="748" y="336" width="52" height="144"/>
+  </g>
+  <g fill="#e0a94e" opacity=".7">
+    <rect x="94" y="270" width="8" height="8"/><rect x="112" y="270" width="8" height="8"/><rect x="94" y="288" width="8" height="8"/><rect x="164" y="342" width="8" height="8"/><rect x="182" y="342" width="8" height="8"/><rect x="164" y="360" width="8" height="8"/><rect x="700" y="286" width="8" height="8"/><rect x="718" y="286" width="8" height="8"/><rect x="700" y="304" width="8" height="8"/>
+  </g>
+  <rect x="0" y="430" width="800" height="90" fill="#120c1c"/>
+  <g shape-rendering="crispEdges">
+    <g transform="translate(184 330)">
+      <rect x="0" y="0" width="104" height="16" fill="#f0e6c8"/>
+      <rect x="-8" y="16" width="120" height="64" fill="#f0e6c8"/>
+      <rect x="0" y="80" width="104" height="12" fill="#d8cba6"/>
+      <rect x="20" y="96" width="64" height="8" fill="#b8a97f"/>
+      <rect x="12" y="104" width="80" height="6" fill="#8f7f5a"/>
+      <rect x="16" y="24" width="14" height="14" fill="#111827"/>
+      <rect x="74" y="24" width="14" height="14" fill="#111827"/>
+      <rect x="40" y="52" width="24" height="6" fill="#111827"/>
+      <rect x="24" y="16" width="8" height="8" fill="#e0a94e"/>
+      <rect x="44" y="8" width="8" height="8" fill="#e0a94e"/>
+      <rect x="64" y="16" width="8" height="8" fill="#e0a94e"/>
+      <rect x="84" y="8" width="8" height="8" fill="#e0a94e"/>
+      <rect x="104" y="28" width="28" height="8" fill="#f0e6c8"/>
+      <rect x="124" y="20" width="8" height="24" fill="#c9c0a4"/>
+      <rect x="136" y="12" width="8" height="40" fill="#c9c0a4"/>
+      <rect x="148" y="4" width="8" height="56" fill="#c9c0a4"/>
+      <rect x="-20" y="40" width="24" height="8" fill="#f0e6c8"/>
+    </g>
+    <g transform="translate(470 360)">
+      <rect x="0" y="20" width="44" height="36" fill="#9e3b2f"/>
+      <rect x="6" y="8" width="32" height="16" fill="#b4543f"/>
+      <rect x="10" y="30" width="8" height="8" fill="#f6f4ee"/>
+      <rect x="28" y="30" width="8" height="8" fill="#f6f4ee"/>
+      <rect x="8" y="12" width="6" height="6" fill="#f6f4ee"/>
+      <rect x="30" y="12" width="6" height="6" fill="#f6f4ee"/>
+    </g>
+    <g transform="translate(560 392)">
+      <rect x="0" y="14" width="36" height="30" fill="#9e3b2f"/>
+      <rect x="4" y="4" width="28" height="12" fill="#b4543f"/>
+      <rect x="8" y="24" width="6" height="6" fill="#f6f4ee"/>
+      <rect x="22" y="24" width="6" height="6" fill="#f6f4ee"/>
+    </g>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#f6f4ee">
+    <rect x="28" y="28" width="186" height="40" fill="#090d18" opacity=".8" stroke="#4ade80" stroke-width="1.4"/>
+    <text x="42" y="45" font-size="10" letter-spacing="3" fill="#4ade80">HP 150/150</text>
+    <rect x="42" y="52" width="150" height="6" fill="#2b3a2f"/>
+    <rect x="42" y="52" width="150" height="6" fill="#4ade80"/>
+    <text x="690" y="46" font-size="10" letter-spacing="2" text-anchor="end" fill="#e0a94e">BOSS / 食堂惊魂夜</text>
+  </g>
+  <g font-family="Songti SC, SimSun, serif" fill="#f6f4ee">
+    <text x="40" y="492" font-size="18" letter-spacing="6" opacity=".55">PAOMIAN HERO</text>
+    <text x="760" y="492" font-size="11" text-anchor="end" opacity=".5">DEMO BUILD 0.9.4</text>
+  </g>
+</svg>

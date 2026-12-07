@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="天津外星语大学校园示意图">
+  <rect width="900" height="560" fill="#f1ece0"/>
+  <g stroke="#d6cdb9" stroke-width="1">
+    <path d="M0 60h900M0 120h900M0 180h900M0 240h900M0 300h900M0 360h900M0 420h900M0 480h900"/>
+    <path d="M60 0v560M120 0v560M180 0v560M240 0v560M300 0v560M360 0v560M420 0v560M480 0v560M540 0v560M600 0v560M660 0v560M720 0v560M780 0v560M840 0v560"/>
+  </g>
+  <g fill="#e4dccb" stroke="#cfc4ad" stroke-width="1">
+    <rect x="90" y="90" width="150" height="96"/>
+    <rect x="300" y="80" width="180" height="110"/>
+    <rect x="560" y="90" width="120" height="96"/>
+    <rect x="110" y="260" width="130" height="80"/>
+    <rect x="340" y="250" width="100" height="90"/>
+    <rect x="590" y="260" width="180" height="80"/>
+    <rect x="120" y="400" width="160" height="80"/>
+    <rect x="360" y="390" width="130" height="90"/>
+    <rect x="600" y="400" width="160" height="80"/>
+  </g>
+  <g fill="none" stroke="#b9ac93" stroke-width="1.2">
+    <path d="M60 220h780M60 370h780M280 40v480M540 40v480"/>
+  </g>
+  <g fill="#f8f5ec" stroke="#1d2f43" stroke-width="2">
+    <rect x="356" y="130" width="150" height="84"/>
+  </g>
+  <text x="431" y="164" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="14" fill="#1d2f43">明理楼</text>
+  <text x="431" y="184" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="8" letter-spacing="1" fill="#1d2f43" opacity=".6">MINGLI BUILDING</text>
+  <g transform="translate(380 112)">
+    <path d="M0 0c-14 0-24 10-24 23 0 17 24 37 24 37s24-20 24-37C24 10 14 0 0 0z" fill="#9e3b2f"/>
+    <circle cx="0" cy="22" r="7" fill="#f8f5ec"/>
+  </g>
+  <g fill="#1d2f43" opacity=".7" font-family="Songti SC, SimSun, serif" font-size="12">
+    <text x="140" y="144">图书馆</text>
+    <text x="360" y="140" opacity="0">.</text>
+    <text x="596" y="144">第一食堂</text>
+    <text x="136" y="306">学生公寓</text>
+    <text x="606" y="306">小卖部</text>
+    <text x="140" y="446">体育场</text>
+    <text x="606" y="446">旧寝</text>
+  </g>
+  <g fill="#9e3b2f" opacity=".7">
+    <circle cx="140" cy="160" r="3"/><circle cx="610" cy="160" r="3"/><circle cx="140" cy="322" r="3"/><circle cx="620" cy="322" r="3"/><circle cx="140" cy="462" r="3"/><circle cx="620" cy="462" r="3"/>
+  </g>
+  <g stroke="#1d2f43" stroke-width="1" opacity=".5">
+    <path d="M40 520h820"/>
+    <path d="M60 508v24M840 508v24"/>
+  </g>
+  <text x="60" y="546" font-family="Helvetica Neue, Arial, sans-serif" font-size="9" letter-spacing="2" fill="#1d2f43" opacity=".55">CAMPUS MAP / NOT TO SCALE</text>
+  <text x="840" y="546" text-anchor="end" font-family="Songti SC, SimSun, serif" font-size="10" fill="#1d2f43" opacity=".55">步行 6 分钟</text>
+</svg>

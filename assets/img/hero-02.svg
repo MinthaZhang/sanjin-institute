@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="学术研讨会主视觉：三分钟时钟与跨学科节点">
+  <defs>
+    <linearGradient id="bg02" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1d31"/>
+      <stop offset=".5" stop-color="#123a56"/>
+      <stop offset="1" stop-color="#0b2035"/>
+    </linearGradient>
+    <radialGradient id="glow02" cx=".73" cy=".45" r=".48">
+      <stop offset="0" stop-color="#d9b87c" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#d9b87c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid02" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#e9dfc9" stroke-width=".6" opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg02)"/>
+  <rect width="1200" height="760" fill="url(#grid02)"/>
+  <rect x="690" y="0" width="510" height="760" fill="url(#glow02)"/>
+  <g fill="none" stroke="#d9b87c" stroke-width=".9" opacity=".55">
+    <circle cx="894" cy="380" r="252"/>
+    <circle cx="894" cy="380" r="196" stroke-dasharray="1 7"/>
+    <circle cx="894" cy="380" r="128"/>
+  </g>
+  <g stroke="#e9dfc9" opacity=".42">
+    <g stroke-width="1.2">
+      <path d="M894 112v34M894 614v34M626 380h34M1128 380h34"/>
+      <path d="M705 191l24 24M1059 545l24 24M705 569l24-24M1059 215l24-24"/>
+    </g>
+    <g stroke-width=".7">
+      <path d="M814 120v18M974 120v18M814 622v18M974 622v18M640 300h18M640 460h18M1120 300h18M1120 460h18"/>
+    </g>
+  </g>
+  <g stroke="#f6f4ee" stroke-linecap="round" fill="none">
+    <path d="M894 380V176" stroke-width="3"/>
+    <path d="M894 380l143 82" stroke-width="3" stroke="#d9b87c"/>
+    <circle cx="894" cy="380" r="8" fill="#d9b87c" stroke="none"/>
+  </g>
+  <path d="M894 176a204 204 0 0 1 176 102" fill="none" stroke="#d9b87c" stroke-width="2" stroke-dasharray="4 6"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#e9dfc9" opacity=".7">
+    <text x="914" y="272" font-size="12" letter-spacing="2">3 MIN</text>
+    <text x="936" y="292" font-size="10" letter-spacing="2" opacity=".65">WAITING AS METHOD</text>
+  </g>
+  <g fill="#f6f4ee">
+    <circle cx="688" cy="280" r="4"/><circle cx="704" cy="470" r="3"/><circle cx="1088" cy="526" r="3.4"/><circle cx="1116" cy="254" r="2.6"/>
+  </g>
+  <g fill="none" stroke="#e9dfc9" stroke-width=".9" opacity=".38">
+    <path d="M688 280l206 100M704 470l190-90M1088 526l-194-146M1116 254l-222 126"/>
+  </g>
+  <g font-family="Songti SC, SimSun, serif" fill="#e9dfc9" opacity=".8" font-size="15">
+    <text x="656" y="264" text-anchor="end">行为观察</text>
+    <text x="664" y="492" text-anchor="end">经济决策</text>
+    <text x="1104" y="548">宗教社会学</text>
+    <text x="1132" y="248">数字人文</text>
+  </g>
+  <g transform="translate(1006 620) rotate(-6)" opacity=".9">
+    <rect width="74" height="74" fill="none" stroke="#b4543f" stroke-width="2.4"/>
+    <rect x="5" y="5" width="64" height="64" fill="none" stroke="#b4543f" stroke-width=".8" opacity=".7"/>
+    <text x="37" y="33" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="17" fill="#d06a52">第</text>
+    <text x="37" y="55" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="17" fill="#d06a52">六届</text>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#e9dfc9">
+    <text x="78" y="690" font-size="11" letter-spacing="4" opacity=".55">SYMPOSIUM / 2026.12.18</text>
+    <text x="1012" y="712" font-size="11" letter-spacing="3" opacity=".55" text-anchor="end">TIANJIN</text>
+  </g>
+</svg>
