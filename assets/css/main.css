@@ -1135,6 +1135,10 @@ table { border-collapse: collapse; width: 100%; }
 }
 .culture-card__body { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 20px; }
 .culture-card__body h3 { color: var(--white); font-size: 20px; margin-bottom: 6px; }
+
+@media (min-width: 1121px) {
+  .culture-card__body h3 { font-size: 18px; }
+}
 .culture-card__body p { margin: 0; font-size: 12px; line-height: 1.7; color: rgba(246, 244, 238, .68); }
 .culture-card__body .kicker { margin-bottom: 7px; font-size: 9px; }
 .culture-card__link {
