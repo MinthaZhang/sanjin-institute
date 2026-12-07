@@ -14,10 +14,6 @@
   </defs>
   <rect width="800" height="520" fill="url(#simBg)"/>
   <rect width="800" height="520" fill="url(#simGrid)"/>
-  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#e9dfc9">
-    <text x="44" y="42" font-size="9" letter-spacing="4" opacity=".55">SURVIVAL SIM / FOUR METRICS</text>
-    <text x="756" y="42" text-anchor="end" font-size="9" letter-spacing="3" opacity=".4">NO STANDARD ANSWER</text>
-  </g>
   <!-- network lines -->
   <g stroke="#c9a86a" stroke-width="1" opacity=".45" fill="none">
     <path d="M190 172L400 280M610 172L400 280M190 388L400 280M610 388L400 280"/>
@@ -80,10 +76,6 @@
   </g>
   <g fill="#7f9b7a" opacity=".85">
     <rect x="542" y="330" width="136" height="4"/><rect x="542" y="330" width="94" height="4" fill="#7f9b7a"/>
-  </g>
-  <g font-family="Helvetica Neue, Arial, sans-serif">
-    <text x="44" y="486" font-size="9" letter-spacing="2" fill="#d06a52">任意一项归零 → 体验结束</text>
-    <text x="756" y="486" text-anchor="end" font-size="9" letter-spacing="2" fill="#e9dfc9" opacity=".4">ANY STAT = 0 / GAME OVER</text>
   </g>
   <g transform="translate(700 70) rotate(-6)">
     <rect width="54" height="54" fill="none" stroke="#b4543f" stroke-width="2"/>
